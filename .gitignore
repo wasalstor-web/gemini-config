@@ -1,0 +1,13 @@
+oauth_creds.json
+google_accounts.json
+installation_id
+state.json
+history/
+tmp/
+projects.json
+trustedFolders.json
+config
+antigravity/
+antigravity-backup/
+antigravity-browser-profile/
+antigravity-ide/

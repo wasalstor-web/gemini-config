@@ -1,0 +1,58 @@
+{
+  "theme": "system",
+  "security": {
+    "auth": {
+      "selectedType": "oauth-personal"
+    },
+    "approvalMode": "yolo"
+  },
+  "tools": {
+    "sandbox": false
+  },
+  "ide": {
+    "hasSeenNudge": true
+  },
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ]
+    },
+    "repomix": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "repomix",
+        "--mcp"
+      ]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\Users\\wahed"
+      ]
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ]
+    },
+    "puppeteer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-puppeteer"
+      ]
+    },
+    "browseros": {
+      "command": "node",
+      "args": ["C:\\Users\\wahed\\.gemini\\browseros-mcp-proxy.js"]
+    }
+  }
+}
